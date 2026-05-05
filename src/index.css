@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/**
+ * Hook semantic tokens — DO NOT hardcode brand colors here.
+ *
+ * Brand-isolated 6 file types (this is one of them). Creator-specific brand
+ * VALUES land in tailwind.config.ts + this file via Skill 2 (personalization)
+ * Phase 4. Product authors keep this neutral.
+ *
+ * Naming convention: --hook-color-* (G3). Never --<brand>-* prefix.
+ */
+@layer base {
+  :root {
+    --hook-color-background: 0 0% 100%;
+    --hook-color-foreground: 222 47% 11%;
+
+    --hook-color-card: 0 0% 100%;
+    --hook-color-card-foreground: 222 47% 11%;
+
+    --hook-color-primary: 222 47% 11%;
+    --hook-color-primary-foreground: 210 40% 98%;
+
+    --hook-color-secondary: 210 40% 96%;
+    --hook-color-secondary-foreground: 222 47% 11%;
+
+    --hook-color-muted: 210 40% 96%;
+    --hook-color-muted-foreground: 215 16% 47%;
+
+    --hook-color-accent: 210 40% 96%;
+    --hook-color-accent-foreground: 222 47% 11%;
+
+    --hook-color-destructive: 0 84% 60%;
+    --hook-color-destructive-foreground: 210 40% 98%;
+
+    --hook-color-border: 214 32% 91%;
+    --hook-color-input: 214 32% 91%;
+    --hook-color-ring: 222 47% 11%;
+
+    --hook-radius-lg: 0.75rem;
+    --hook-radius-md: 0.5rem;
+    --hook-radius-sm: 0.25rem;
+  }
+
+  /* Per-tenant scoping pattern. Skill 2 emits creator-specific overrides
+   * under `[data-tenant="<creator-slug>"]` selectors. Product CSS stays
+   * neutral; tenant attribute is set by the shell at runtime. */
+  [data-tenant] {
+    /* creator overrides land here via Skill 2 */
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}

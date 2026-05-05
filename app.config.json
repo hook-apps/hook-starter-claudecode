@@ -1,0 +1,81 @@
+{
+  "$schema": "https://schema.usehook.net/app-config/v1.json",
+  "product_slug": "__SLUG__",
+  "product_version": "0.1.0",
+  "default_locale": "pt-BR",
+  "supported_locales": ["pt-BR"],
+  "supported_currencies": ["BRL"],
+  "default_features": [
+    "pwa-install",
+    "push-notifications",
+    "sw-update-reload",
+    "paywall-asaas",
+    "google-oauth",
+    "email-password-auth",
+    "email-verify-banner",
+    "session-expired-banner",
+    "loading-state-async-button",
+    "payment-return-handler",
+    "instagram-share",
+    "whatsapp-share"
+  ],
+  "feature_flags": {},
+  "persistedKeys": ["profile", "preferences"],
+  "dependencies_allowlist": [
+    "react",
+    "react-dom",
+    "react-router-dom",
+    "@hook-sdk/sdk",
+    "@hook-sdk/template",
+    "react-i18next",
+    "i18next",
+    "sonner",
+    "tailwind-merge",
+    "clsx"
+  ],
+  "subscription": {
+    "mode": "pay_first",
+    "trial_days": 0,
+    "trial_type": "nenhum",
+    "cpf_required": true,
+    "cycles": ["MONTHLY"],
+    "checkoutMethods": ["card", "pix-once"],
+    "cancel_window_days": 7,
+    "paywall_config": {
+      "title": "Acesse __SLUG__ Premium",
+      "subtitle": "Tudo o que você precisa.",
+      "benefits": [
+        "Benefício 1",
+        "Benefício 2",
+        "Benefício 3"
+      ],
+      "cta": "Assinar agora",
+      "priceHint": "R$ 19,90/mês",
+      "footerNote": "Cancele quando quiser. Pagamento via Asaas."
+    },
+    "anchorPrices": {
+      "monthly_cents": 4990,
+      "yearly_cents": null
+    },
+    "prices": {
+      "monthly_cents": 1990,
+      "yearly_cents": null
+    }
+  },
+  "auth": {
+    "has_forgot": true,
+    "email_verification_required": true,
+    "min_password_length": 8,
+    "pre_auth_routes": ["/welcome"],
+    "post_auth_landing": "/",
+    "signup_anti_enum": true
+  },
+  "deepLinks": {
+    "passwordReset": "/reset?token=:token",
+    "emailVerify": "/?verified=1"
+  },
+  "assets": {},
+  "sdk_version_required": ">=0.16.0 <1.0.0",
+  "template_version_required": ">=0.10.0 <1.0.0",
+  "max_bundle_size_kb": 800
+}

@@ -1,0 +1,44 @@
+{
+  "name": "hook-starter-claudecode",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Pre-converted Hook product starter for Claude Code. Clone or use as template; CLAUDE.md auto-loads the rules engine, AGENTS.md is the cross-tool agent contract.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "validate": "bun run scripts/starter-check.ts .",
+    "starter:check": "bun run scripts/starter-check.ts",
+    "test": "bun test",
+    "lint": "biome check src",
+    "format": "biome format --write src"
+  },
+  "dependencies": {
+    "@hook-sdk/sdk": "^0.18.0",
+    "@hook-sdk/template": "^0.14.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.0",
+    "react-i18next": "^15.1.0",
+    "i18next": "^23.16.0",
+    "sonner": "^1.7.0",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.5.5"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "typescript": "^5.8.3",
+    "vite": "^5.4.19",
+    "@vitejs/plugin-react": "^4.3.0",
+    "vite-plugin-css-injected-by-js": "^3.5.2",
+    "@laynezh/vite-plugin-lib-assets": "^1.1.0",
+    "tailwindcss": "^3.4.17",
+    "postcss": "^8.4.49",
+    "autoprefixer": "^10.4.20",
+    "@types/node": "^20.17.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1"
+  }
+}
